@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <p class="coret">〰</p>
+            <div class="lingkaran"></div>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Project</a>
+        </nav>
+
+        <main>
+            <h1>Dzofiroh An - Nur</h1>
+
+            <div class="profile">
+                <img src="jopjop.jpeg" alt="My Profile">
+
+                <div class="about">
+                    <h3>About me!</h3>
+                    <p>
+                        I'm student of Wikrama Vocational
+                        high school 10th grade. I really
+                        want to be a game developer.
+                    </p>
+                </div>
+            </div>
+
+            <div class="hiasan">〰</div>
+
+            <div class="quotes">
+                <p>
+                    Just because it's hard doesn't<br>
+                    mean you can't.
+                </p>
+
+                <p>
+                    study now, be proud<br>
+                    later.
+                </p>
+            </div>
+
+        </main>
+
+    </div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="sidebar"></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="project.html" class="active">Project</a>
+        </nav>
+
+        <main class="project-page">
+
+            <div class="project-list">
+
+                <div class="project-item"></div>
+                    <img src="Screenshot 2026-12-16 204000.png"
+                    <br>
+                    <P> My two study group partners and I created a website focused on the 
+                        processing of organic, inorganic, and hazardous (B3) waste.
+
+                        https://fadlillahmahadir-droid.github.io/inquiri-k3/
+
+                        this is link web inkuiri
+
+                    </P>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>certificate</title>
+    </head>
+    <body>
+        <div class="container">
+
+        <div class="sidebar"></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="project.html" class="active">Project</a>
+            <a href="sertifikat" class="active">Certificate</a>
+
+        </nav>
+
+        <main class="project-page">
+
+            <div class="project-list">
+
+                <div class="project-item">
+                    <img src="Screenshot 2026-12-16 212650.png" alt="Project 2">
+                    <img src="Sertifikat code org.jpg"
+                </div>
+                    <P> These are the certificates I received from RevoU and Code.org. I earned the one from RevoU by participating in 
+                        7 days of learning sessions via Google Meet, and I earned the one 
+                        from Code.org by completing all the missions, such as the Minecraft-themed ones.
+                    </P>
+            
+
+    
+                
+                
+
+            <div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+        
+    </body>
+    </html>
+    
+
+
+
+</body>
+</html>
+
+
+</body>
+</html>
+
+</body>
+</html>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #202020;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 95%;
+    min-height: 540px;
+    margin: 20px auto;
+    background-color: #92956a;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.sidebar {
+    width: 20%;
+    height: 100%;
+    min-height: 540px;
+    background-color: #b2bd83;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.coret {
+    color: white;
+    font-size: 40px;
+    margin: 20px;
+}
+
+.lingkaran {
+    width: 130px;
+    height: 130px;
+    background-color: #637958;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 30px;
+    left: -60px;
+}
+
+
+
+
+
+nav {
+    position: absolute;
+    top: 10px;
+    left: 25%;
+}
+
+nav a {
+    color: #263a1d;
+    text-decoration: none;
+    margin-right: 40px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
+nav a:first-child {
+    background-color: aliceblue;
+    padding: 5px 20px;
+    border-radius: 50%;
+}
+
+
+
+main {
+    margin-left: 20%;
+    padding: 45px 30px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-family: cursive;
+    font-style: italic;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 45px;
+}
+
+
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.profile img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid black;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+.about h3 {
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+.about p {
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+
+
+.hiasan {
+    color: white;
+    font-size: 35px;
+    margin-top: 20px;
+    margin-left: 220px;
+}
+
+
+
+.quotes {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: white;
+    font-family: Georgia, serif;
+    margin-top: 65px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .profile {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .profile img {
+        width: 180px;
+    }
+
+    .quotes {
+        margin-top: 40px;
+        gap: 15px;
+    }
+}
+
+
+
+
+.project-page {
+    margin-left: 20%;
+    padding: 48px 30px;
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project-item img {
+    width: 270px;
+    height: 145px;
+    object-fit: cover;
+}
+
+
+
+nav a.active {
+    background-color: aliceblue;
+    padding: 5px 20px;
+    border-radius: 50%;
+} 
+
+.project-list p {
+    color: white;
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
